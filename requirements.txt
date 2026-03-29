@@ -1,0 +1,44 @@
+# --- Web Framework ---
+fastapi==0.111.0
+uvicorn[standard]==0.29.0        # ASGI server that runs FastAPI
+ 
+# --- Database: PostgreSQL ---
+sqlalchemy==2.0.30               # ORM — maps Python classes to DB tables
+asyncpg==0.29.0                  # async PostgreSQL driver (required by SQLAlchemy async)
+alembic==1.13.1                  # DB migrations — how you evolve your schema over time
+pgvector==0.2.5                  # vector similarity search extension for PostgreSQL
+ 
+# --- Database: Redis ---
+redis==5.0.4                     # Redis client for Python
+ 
+# --- Database: Neo4j ---
+neo4j==5.20.0                    # official Neo4j Python driver
+ 
+# --- Auth ---
+python-jose[cryptography]==3.3.0 # JWT creation and verification
+passlib[bcrypt]==1.7.4           # password hashing
+ 
+# --- Config ---
+pydantic-settings==2.2.1         # reads .env file into a typed Settings object
+python-dotenv==1.0.1             # loads .env for local dev
+ 
+# --- HTTP Client (for external APIs: Gemini, OpenWeatherMap) ---
+httpx==0.27.0                    # async HTTP client
+google-generativeai==0.5.4       # Gemini API client
+ 
+# --- Background Jobs ---
+apscheduler==3.10.4              # runs hourly/nightly/morning jobs inside FastAPI
+ 
+# --- File Uploads ---
+python-multipart==0.0.9          # required for FastAPI to accept form/file uploads
+ 
+# --- Utilities ---
+python-dateutil==2.9.0           # sane date parsing
+pytz==2024.1                     # timezone handling
+ 
+# --- ML (wrappers — Mrudduni/Arnav own training, you own calling) ---
+numpy==1.26.4
+scikit-learn==1.4.2
+xgboost==2.0.3
+sentence-transformers==2.7.0
+shap==0.45.0
